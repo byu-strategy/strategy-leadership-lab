@@ -76,14 +76,15 @@ rather than dropping the course.
 
 ## Grading
 
-The course is letter graded. Four components:
+The course is letter graded. Two components, updated Nov 9, 2026:
 
 | Component | Weight |
 |---|---|
+| Attendance | 50% |
 | Weekly update emails | 50% |
-| Attendance | 25% |
-| Feedback conversation | 10% |
-| Discussant | 15% |
+
+If you already led a discussion as a discussant, you earn 3 points of extra credit on your
+final grade.
 
 Nothing is graded on hours worked, so an unpaid volunteer VP can earn full marks. See
 [Assessments](00-assessments.qmd) for detail.

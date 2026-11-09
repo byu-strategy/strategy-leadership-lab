@@ -5,24 +5,14 @@ author: "Scott Murff"
 
 # Feedback Conversations
 
-Once, at the end of the semester, you sit down with the person you report to and have a real conversation
-about how the work is going, in both directions. Then each of you submits a short reflection
-saying it happened and what you took from it.
+This conversation is no longer graded, and there is no reflection to submit (updated Nov 9,
+2026). It is still recommended: once, at the end of the semester, sit down with the person you
+report to and talk about how the work is going, in both directions.
 
 There is no survey and no rating form. Filling out a scored questionnaire about someone you
 see every week is awkward, and it produces a document instead of a conversation. The
 conversation is the point. Learning to give a colleague a specific, useful, uncomfortable
 piece of feedback in person is the single most transferable skill in this course.
-
-## What Is Graded
-
-The reflection, not the feedback. You get credit for having the conversation and submitting
-your reflection. Nothing anyone says about you affects your grade, in either direction.
-
-That is deliberate. If the feedback you received moved your grade, everyone would learn to
-say pleasant things, and the instrument would be worth nothing. It also keeps the course fair
-across employees and volunteers: a conversation costs the same thirty minutes whether you are
-paid for nine hours a week or volunteering for four.
 
 ## Who Talks to Whom
 
@@ -42,12 +32,7 @@ each other's work than anyone else in the program, and no form would capture it.
 
 ## When
 
-| Conversation held | Reflection due |
-|---|---|
-| Nov 17 to Dec 4 | Fri, Dec 4, 11:59 PM |
-
-Schedule the conversation yourself. If a pair has not met by Fri, Dec 4, use that session's
-Practice block.
+Between Nov 17 and Dec 4. Schedule the conversation yourself.
 
 ## How the Conversation Goes
 
@@ -112,15 +97,5 @@ recruiters, alumni, firm contacts, faculty, students from other majors.
 
 Nobody is strong on all four. The useful conversation is about one of them.
 
-## The Reflection
-
-Short. Four things, submitted by each person independently:
-
-1. Who you met with and when
-2. The one thing you are working on next
-3. One thing you committed to as a result
-4. One thing you asked them to do differently
-
-Write about yourself, not about them. This is not a place to record what someone else is bad
-at. If something came up that needs more than a conversation, bring it to Scott, Soraya, or
-your faculty advisor directly. It does not travel through a reflection.
+If something comes up that needs more than a conversation, bring it to Scott, Soraya, or your
+faculty advisor directly.

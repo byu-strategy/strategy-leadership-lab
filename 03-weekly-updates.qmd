@@ -5,8 +5,10 @@ author: "Scott Murff"
 
 # Weekly Updates
 
-Every student in the Lab sends a written end-of-week update to the person they report to,
-with `strategy-program@byu.edu` in CC.
+Send one email a week to the person you report to and CC `strategy-program@byu.edu`. Use the
+subject line `Weekly Update - Your Name - Week of [date]`. Co-presidents may send one update
+for the pair, as long as it names both of you. Do not send updates only to Scott or only to
+your advisor.
 
 That is the whole mechanism, and it is accountability all the way up the chain. A club VP
 reports to their co-presidents. Those co-presidents report to Soraya. The program
@@ -117,7 +119,7 @@ the Friday Announcements block is built from.
 ## Example
 
 ```
-Subject: PMA Weekly Update - [Name] - Week of Sep 8
+Subject: Weekly Update - [Name] - Week of Sep 8
 
 Hi Soraya,
 
@@ -149,8 +151,8 @@ A VP update is shorter. Three sections, often five or six bullets total.
 
 ## Grading
 
-Twelve updates, graded individually. The category weight is on the
-[Assessments](00-assessments.qmd) page.
+Twelve updates, 50% of the course grade. One co-president update that names both co-presidents
+counts for both. The other 50% is attendance; see [Assessments](00-assessments.qmd).
 
 | You are | Full credit | Half credit through | No credit |
 |---|---|---|---|
@@ -161,8 +163,8 @@ Each late window closes at the point the update stops being useful. A VP update 
 after Monday night missed the roll-up it was meant to feed. A presidency update that arrives
 after Wednesday leaves nobody time to act on a blocker before the week ends.
 
-Missing the CC means the update cannot be tracked, and an untracked update does not count.
-Add `strategy-program@byu.edu` to your contacts in week one.
+The CC is how updates are tracked. Updates already sent without the CC still count; from now
+on, include it so your update is recorded. Add `strategy-program@byu.edu` to your contacts.
 
 ## What Makes a Good Update
 

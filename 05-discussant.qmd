@@ -5,11 +5,8 @@ author: "Scott Murff"
 
 # Being a Discussant
 
-Each student leads one 15 minute discussion during the semester, with up to two classmates.
-Sarah and Luke went first. Sign up on the sign-up sheet by Wednesday, October 7.
-
-The sign-up sheet link is in Canvas, in the Start here module and on the Discussant
-assignment.
+The discussant role is no longer required (updated Nov 9, 2026). If you already led a
+discussion, you earn 3 points of extra credit on your final grade.
 
 ## What you do
 
@@ -22,8 +19,6 @@ assignment.
 3. **Lead the discussion.** Fifteen minutes on Friday. Ask the class questions and get them
    talking. Do not present.
 
-The group with the October 9 session has until Wednesday, October 7 for the pre-read.
-
 ## Questions to use
 
 You can use these, write your own, or both.
@@ -31,17 +26,3 @@ You can use these, write your own, or both.
 1. Which of this leader's principles do you admire, and what did it look like in practice?
 2. When does that principle go too far? See the [Principles](06-principles.qmd) page.
 3. When would you have done something different from what this leader did?
-
-## Grading
-
-15 points, 15% of the course grade.
-
-| | Points |
-|---|---|
-| Pre-read emailed to the class and linked in the sign-up sheet on time | 5 |
-| You brought questions for the class | 5 |
-| The class discussed; you did not present | 5 |
-
-## If you cannot make your session
-
-Swap with someone, then tell Scott and update the sign-up sheet.

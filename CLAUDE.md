@@ -34,7 +34,7 @@ The site is student-facing. Structure follows `byu-strategy/product-management`.
 ```
 index.qmd                 # Syllabus: structure, who is in the room, grading, credit vs pay
 00-schedule.qmd           # Weekly session schedule
-00-assessments.qmd        # The three course requirements
+00-assessments.qmd        # Grading: attendance and weekly updates, 50% each
 01-operating-model.qmd    # Program structure, clubs, selection process, employee vs volunteer
 90-resources.qmd          # Readings and links
 ```
@@ -43,9 +43,13 @@ Source for `01-operating-model.qmd` is `_materials/Strategy_Operating_Model.pdf`
 
 ## Still Unset
 
-The grading scheme and category weights; the absence policy; the AI proficiency bar; the
-leadership development topics for sessions 2 to 12; BYU policy boilerplate. These are marked
-TBD in the files. Do not invent them, ask.
+The AI proficiency bar; the leadership development topics for sessions 2 to 12; BYU policy
+boilerplate. These are marked TBD in the files. Do not invent them, ask.
+
+Grading since 2026-11-09 (Scott): attendance 50%, weekly updates 50%. Discussant is no longer
+required; students who already led one get extra credit. The feedback conversation is not
+graded. One co-president update counts for both co-presidents, and updates that missed the CC
+count.
 
 Settled: Fridays 12:30 to 1:45 PM in 1315 TNRB, 1.5 credits, 12 sessions Sep 4 to Dec 4, 2026.
 Source is the Fall 2026 teaching schedule (STRAT 490R section 002) and the BYU academic
