@@ -48,8 +48,7 @@ boilerplate. These are marked TBD in the files. Do not invent them, ask.
 
 Winter 2027 (Scott, 2026-12-08): Thursdays 11:00 AM to 12:15 PM, 14 sessions Jan 7 to Apr 8
 (BYU 2027 academic calendar), room TBD. 300 points: attendance 14 x 10, weekly updates 14 x 10,
-contribution to STRAT 326 (Soraya Cullimore) 20; AI Foundry leaders get contribution to the AI
-Foundry (Scott) instead. Two 10-point extra-credit items. Weekly updates are Canvas graded
+contribution to STRAT 326 (Soraya Cullimore) 20, for everyone including AI Foundry leaders. Two 10-point extra-credit items. Weekly updates are Canvas graded
 surveys written in the last 10 minutes of class, due Thursday 11:59 PM, 10% off per day, closed
 after 7 days. No emails. Sarah Millett and Luke Stacey mark attendance in Canvas as TAs. Do not
 publish an exceptions line for late updates; Scott handles those case by case. The Discussant
