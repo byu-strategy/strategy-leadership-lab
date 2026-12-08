@@ -5,39 +5,45 @@ author: "Scott Murff"
 
 # Strategy Program Operating Model
 
-The Strategy Program administers four career clubs that serve students across campus. Club
-membership is open by career interest, not by major: a student headed for consulting,
-product, or corporate strategy belongs in the relevant club whether they are a strategy
-major or not. Roughly half the leaders in this room are majoring in something else.
+The BYU Marriott Strategy Program includes the Strategic Management undergraduate major, MBA
+courses taught by its faculty, and the AI Foundry, an experiential learning experience for MBA
+and undergraduate students. The program also administers four career clubs that serve students
+across campus.
 
-The program has grown by 50% over the last five years and now serves 120 new students per
-year through the major, plus another 100 to 200 students from other majors across the
-Marriott School and campus. The operating model
-below aligns faculty, student leaders, career services, and academic advisement at that
-scale. It has three parts, followed by the AI Foundry's leadership team.
+The program has grown by 50% over the last five years and now serves 120 new students a year
+through the major, plus another 100 to 200 students from other majors across the Marriott School
+and campus.
+Club membership is open by career interest, not by major: a student headed for consulting,
+product, or corporate strategy belongs in the relevant club whether they are a strategy major or
+not.
 
-## 1. Integrated Leadership
+Students lead most of this work, in three leadership teams: the program presidency, the clubs,
+and the AI Foundry. All three meet together in this Lab every Thursday at 11:00 AM. This page
+describes who oversees them, how each team is organized, and how leaders are chosen.
 
-Four roles share oversight of the student leadership team. They oversee the clubs on behalf
-of the whole student population the clubs serve, not only strategy majors.
+## 1. Faculty and Staff
 
 | Role | Who | Responsibility |
 |---|---|---|
-| Program Director | Scott Murff | Program strategy and cross-unit coordination |
-| Business Career Director | Soraya Cullimore | Employer relationships; supervises the three career club co-president pairs |
+| Program Director and AI Foundry Faculty Director | Scott Murff | Program strategy and cross-unit coordination; leads the presidency and the AI Foundry |
+| Business Career Director | Soraya Cullimore | Employer relationships; supervises the MCA, PMA, and CSA co-presidents; teaches STRAT 326, Career Development |
 | Advisement Director | Lisa Giguere | Academic advising and graduation planning |
-| Club faculty advisors | See below | Mentorship, industry connections, domain expertise |
+| WSA advisor | Lena Lizunova | Supervises the WSA co-presidents |
+| Club faculty advisors | See the clubs table below | Mentorship, industry connections, domain expertise |
 
-## 2. The Clubs
+## 2. Three Leadership Teams
 
-Each career club exists to open doors and prepare students for a specific profession. The
-clubs are organized around where students are headed, not what they are majoring in, and are
-open to students from any major. The Strategy Program administers them and supplies the
-faculty advisors and career services support.
+### Program Presidency
 
-MCA, PMA, and CSA co-presidents report operationally to Soraya Cullimore, with a dotted line
-to their faculty advisor. WSA is an affinity group providing community and mentorship; its
-co-presidents report directly to Lena Lizunova.
+Two co-presidents lead the Strategy Program's student leadership and report to Scott Murff. Four
+VPs report to the co-presidents: VP Events, VP Marketing, VP Alumni, and VP Student Development.
+
+### The Clubs
+
+Each career club exists to open doors and prepare students for a specific profession. The clubs
+are organized around where students are headed, not what they are majoring in, and are open to
+students from any major. The Strategy Program administers them and supplies the faculty advisors
+and career services support.
 
 | Club | Full name | Mission | Faculty advisor |
 |---|---|---|---|
@@ -46,62 +52,24 @@ co-presidents report directly to Lena Lizunova.
 | CSA | Corporate Strategy Association | Place students in corporate strategy and ops roles, any major | Ben Lewis |
 | WSA | Women in Strategy Association | Community and mentorship for women across majors | Lena Lizunova |
 
-Ben Lewis is the current CSA advisor. Two earlier sources still say Mark Hansen: the
-operating model PDF, and the May 2026 email announcing the operating model. Ben Lewis is
-correct.
+Each club is led by two co-presidents, and its VPs report to them. MCA, PMA, and CSA
+co-presidents report to Soraya Cullimore, with a dotted line to their faculty advisor. WSA is an
+affinity group providing community and mentorship; its co-presidents report to Lena Lizunova.
 
-## 3. Leadership Selection
+Strategy Program and club leaders help Soraya Cullimore lead STRAT 326, Career Development, which
+meets Thursdays at 11:30 AM. The two courses overlap on purpose: everyone is together from 11:00,
+and the leaders helping with STRAT 326 that week move to it at 11:30.
 
-Leadership positions are open to students from any major. What qualifies someone is
-credibility in the career track the club serves, not enrollment in the strategy major.
+### AI Foundry {#ai-foundry-leadership}
 
-Current co-presidents nominate successors. The hiring committee considers those nominations and
-makes the final decision. Volunteer VPs are selected by co-presidents with no committee
-approval required.
+Teams of MBA and undergraduate students in the AI Foundry build AI products and deliver
+consulting engagements for real clients. Its purpose: "The purpose of the AI Foundry is to
+develop disciple-leaders who use AI to enhance human flourishing."
 
-| Position | Count | Hiring committee |
-|---|---|---|
-| Presidency: co-presidents, VP Events, VP Marketing | 4 | Scott Murff |
-| MCA co-presidents | 2 | Soraya Cullimore and David Bryce |
-| PMA co-presidents | 2 | Soraya Cullimore and Scott Murff |
-| CSA co-presidents | 2 | Soraya Cullimore and Ben Lewis |
-| VP Alumni | 1 | Soraya Cullimore and Scott Murff |
-| VP Student Development | 1 | Lisa Giguere and Scott Murff |
-| WSA co-presidents | 2 | Lena Lizunova |
-
-**Timeline.** Most positions are filled in March and active by May. MCA is the exception:
-co-presidents are selected in November, after consulting offers settle. Off-cycle graduations
-can create mid-year vacancies, which the relevant hiring committee fills as needed.
-
-MCA co-president criteria: demonstrated success in consulting recruiting, leadership ability,
-and credibility to represent the program to top firms.
-
-## Employee and Volunteer Roles
-
-Thirteen student leaders are employees; roughly sixteen are volunteers. The difference is scope
-and time commitment.
-
-| | Employee | Volunteer |
-|---|---|---|
-| Hours per week | 8 to 10 | 3 to 5 |
-| Commitment | Full year | Semester or year |
-| Scope | Owns outcomes | Owns specific tasks and initiatives |
-| Accountability | Performance-based, like any job | Lower stakes, can step back when busy |
-| Selection | Nominated and interviewed | Selected by co-presidents |
-
-## AI Foundry Leadership {#ai-foundry-leadership}
-
-The AI Foundry is the Strategy Program's experiential learning experience for MBA and
-undergraduate students: teams of students build AI products and deliver consulting engagements
-for real clients. Its purpose: "The purpose of the AI Foundry is to develop disciple-leaders who
-use AI to enhance human flourishing."
-
-Nine second-year MBAs lead the Foundry with Scott Murff, the Faculty Director, in addition to
-their Builder role on a Foundry team. Leadership roles are not paid. Every leader enrolls in this
-Lab through the AI Foundry Leadership Lab section (MBA 693R).
-
-The structure is flat. All nine report to Scott Murff, and the Student Managing Director leads
-the team's weekly meeting, which is held during the Lab.
+Nine second-year MBAs lead the Foundry with Scott Murff. Each also works on a Foundry client or
+product team, which the Foundry calls their Builder role. The structure is flat: all nine report
+to Scott Murff, and the Student Managing Director leads the team. Foundry leaders enroll in this
+Lab through its MBA 693R section, AI Foundry Leadership Lab.
 
 | Role | Owns |
 |---|---|
@@ -118,15 +86,43 @@ the team's weekly meeting, which is held during the Lab.
 Each role's mandate, tasks, deliverables, and KPIs are in the
 [Foundry leadership role descriptions](https://byu-strategy.github.io/ai-foundry/students/15-leadership-roles.html).
 
-### How the Foundry Team Uses the Lab
+At least once a semester, Foundry leaders visit STRAT 326 to tell undergraduates what MBAs do in
+the Foundry.
 
-- **Leadership development and drills** with everyone else in the room.
-- **Practice:** the Foundry leadership meeting, led by the Student Managing Director, in three
-  parts: Clients, Supporters, and Talent and Brand. The agenda goes to the Directors by
-  Wednesday evening.
-- **Weekly update** in Canvas like every other leader. Directors include their KPI numbers in
-  the first question. The summary goes to Scott Murff and the Student Managing Director.
+## 3. Leadership Selection
 
-At least once a semester, Foundry leaders visit STRAT 326, Career Development, to tell
-undergraduates what MBAs do in the Foundry. In place of the STRAT 326 contribution score, Foundry
-leaders are assessed by Scott Murff on their contribution to the AI Foundry.
+Leadership positions are open to students from any major. What qualifies someone is credibility
+in the work the team does, not enrollment in the strategy major.
+
+Current co-presidents nominate successors, and the hiring committee makes the final decision.
+VPs are selected by their co-presidents with no committee approval required.
+
+| Position | Count | Hiring committee |
+|---|---|---|
+| Program co-presidents, VP Events, VP Marketing | 4 | Scott Murff |
+| VP Alumni | 1 | Soraya Cullimore and Scott Murff |
+| VP Student Development | 1 | Lisa Giguere and Scott Murff |
+| MCA co-presidents | 2 | Soraya Cullimore and David Bryce |
+| PMA co-presidents | 2 | Soraya Cullimore and Scott Murff |
+| CSA co-presidents | 2 | Soraya Cullimore and Ben Lewis |
+| WSA co-presidents | 2 | Lena Lizunova |
+| AI Foundry leadership team | 9 | Scott Murff |
+
+**Timeline.** Most positions are filled in March and active by May. MCA is the exception:
+co-presidents are selected in November, after consulting offers settle. AI Foundry leaders are
+second-year MBAs who ask to be considered, and rank up to three roles, when they apply to the
+Foundry. Off-cycle graduations can create mid-year vacancies, which the relevant hiring committee
+fills as needed.
+
+MCA co-president criteria: demonstrated success in consulting recruiting, leadership ability, and
+credibility to represent the program to top firms.
+
+## 4. How Each Team Uses the Lab
+
+| Block | Presidency and clubs | AI Foundry |
+|---|---|---|
+| Announcements, leadership topic, drills (11:00 to 11:30) | Together | Together |
+| Practice (11:30 to 12:05) | Club and presidency work, coaching; leaders helping with STRAT 326 leave at 11:30 | Foundry leadership meeting, led by the Student Managing Director: Clients, Supporters, and Talent and Brand |
+| Weekly update (12:05 to 12:15) | In Canvas | In Canvas, with Directors' KPI numbers |
+
+See the [Session Template](02-session-template.qmd) and [Weekly Updates](03-weekly-updates.qmd).

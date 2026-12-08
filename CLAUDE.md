@@ -57,6 +57,10 @@ role was removed.
 
 Fall 2026 ended with every student given an A, conditional on the end-of-semester survey.
 
+The operating model PDF and the May 2026 announcement email name Mark Hansen as CSA advisor; Ben Lewis is correct.
+The pay model is not settled (Scott, 2026-12-08), so `01-operating-model.qmd` describes roles and
+reporting lines only. Do not add pay, hours, or employee counts until Scott confirms them.
+
 The operating model PDF says the Lab is Pass/Fail. That is out of date: the course is letter
 graded. Do not restore Pass/Fail from the PDF.
 
