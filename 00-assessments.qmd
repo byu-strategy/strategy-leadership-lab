@@ -5,70 +5,59 @@ author: "Scott Murff"
 
 # Assessments
 
-The course is letter graded. Two things are graded: you show up, and you report your work.
-This replaces the earlier four-part scheme as of Nov 9, 2026.
+The course is letter graded on 300 points. Three things are graded: you show up, you report
+your work each week, and you help lead STRAT 326.
 
-| Component | What it means | Weight |
+| Component | What it means | Points |
 |---|---|---|
-| Attendance | Be in the room. Twelve sessions, one free absence. | 50% |
-| Weekly update emails | Twelve updates to the person you report to, CC strategy-program@byu.edu. VPs Friday, presidencies Monday. See [Weekly Updates](03-weekly-updates.qmd). | 50% |
+| Attendance | Be in the room. 14 sessions at 10 points each. | 140 |
+| Weekly updates | Three short questions in Canvas at the end of each class. 14 at 10 points each. See [Weekly Updates](03-weekly-updates.qmd). | 140 |
+| Contribution to STRAT 326 | How you helped lead STRAT 326, Career Development, assessed by Soraya Cullimore at the end of the semester. | 20 |
+| **Total** | | **300** |
 
-If you already led a discussion as a discussant, you earn 3 points of extra credit on your
-final grade. See [Being a Discussant](05-discussant.qmd). The discussant role and the feedback
-conversation are no longer required.
+AI Foundry leaders are assessed on their contribution to the AI Foundry by Scott Murff in
+place of STRAT 326.
 
 Nothing in this course is graded on hours worked. Every component is available in full to an
 unpaid volunteer VP and a paid employee alike, by design. See Credit and Pay in the
 [syllabus](index.qmd).
 
-## Weekly Update Emails
-
-Send one email a week to the person you report to and CC strategy-program@byu.edu. Use the
-subject line `Weekly Update - Your Name - Week of [date]`. Co-presidents may send one update
-for the pair, as long as it names both of you. Do not send updates only to Scott or only to
-your advisor.
-
-Twelve updates each. The CC is how completion is tracked. Updates already sent without the CC
-still count; from now on, include it so your update is recorded.
-
-Two deadlines, because the updates cascade. VPs write first so their co-presidents have
-something to roll up.
-
-| You are | Full credit | Half credit through | No credit |
-|---|---|---|---|
-| VPs | Fri, 11:59 PM | Mon, 11:59 PM | After Monday |
-| Presidencies | Mon, 11:59 PM | Wed, 11:59 PM | After Wednesday |
-
-Nothing here requires working on a Saturday or a Sunday. The reporting table, format, and an
-example are on the [Weekly Updates](03-weekly-updates.qmd) page.
-
 ## Attendance
 
-Twelve sessions. Attendance is taken starting Fri, Oct 9. Everyone has full credit for the
-sessions before that.
+Fourteen sessions, Thursdays at 11:00 AM, Jan 7 through Apr 8. Sarah Millett and Luke Stacey
+mark attendance in Canvas during class.
 
-**Everyone gets one free absence, no questions asked.** Do not email anyone about it, do not
-explain it, do not apologize for it. It is yours to spend on whatever the semester throws at
-you: an interview, an illness, a family thing, a week that got away from you.
+Each session is worth 10 points. If you are helping lead STRAT 326 at 11:30 that day, you
+count as present.
 
-After that, absences count.
+## Weekly Updates
 
-| Sessions missed | Attendance credit |
+Fourteen updates, one per session, each worth 10 points. You write it in Canvas during the last
+10 minutes of class, and it is due Thursday at 11:59 PM.
+
+| Submitted | Credit |
 |---|---|
-| 0 or 1 | Full |
-| 2 | 11 of 12 |
-| 3 | 10 of 12 |
-| and so on | one session per absence |
+| By Thursday, 11:59 PM | 10 points |
+| Late | 1 point off per day |
+| More than 7 days late | 0. The update closes and can no longer be submitted |
 
-Each absence past the first costs about four points of your final grade.
+A missing update scores 0 in Canvas once it is past due. The questions, who reads your update,
+and what to do if you hold two roles are on the [Weekly Updates](03-weekly-updates.qmd) page.
 
-The free absence does not excuse that week's update, which is sent by email and does not
-require you to be in the room.
+## Contribution to STRAT 326
+
+The Lab's leaders help teach STRAT 326, Career Development, which meets Thursdays at 11:30 AM.
+Soraya Cullimore, who teaches it, assigns up to 20 points at the end of the semester for how
+you contributed.
 
 ## Extra Credit
 
-If you already led a discussion as a discussant, you earn 3 points of extra credit on your
-final grade. See [Being a Discussant](05-discussant.qmd).
+Two items, up to 10 points each:
+
+- A mid-semester survey, due Fri, Feb 26
+- The end-of-semester BYU course rating for this course
+
+Each one makes up one missed session or update.
 
 There is no separate AI assessment. AI proficiency is built and demonstrated in the weekly
 drills, which is why the paid subscription is required. See Required Tools in the

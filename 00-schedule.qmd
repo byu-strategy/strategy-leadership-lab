@@ -5,23 +5,26 @@ author: "Scott Murff"
 
 # Schedule
 
-Fridays 12:30 to 1:45 PM in 1315 TNRB. Twelve sessions, Sep 4 through Dec 4. Each session is
-30 minutes of leadership development followed by a 45 minute project roundtable.
+Thursdays 11:00 AM to 12:15 PM. Fourteen sessions, Jan 7 through Apr 8. Each session is 30
+minutes of leadership development followed by a 45 minute project roundtable. The weekly
+update is written in the last 10 minutes.
 
 | # | Date | Leadership development (30 min) | Roundtable (45 min) |
 |---|---|---|---|
-| 1 | Fri, Sep 4 | Kickoff: the operating model, roles, expectations | Semester priorities by club |
-| 2 | Fri, Sep 11 | TBD | Club and presidency updates |
-| 3 | Fri, Sep 18 | TBD | Club and presidency updates |
-| 4 | Fri, Sep 25 | TBD | Club and presidency updates |
-| 5 | Fri, Oct 2 | TBD | Club and presidency updates |
-| 6 | Fri, Oct 9 | TBD | Club and presidency updates |
-| 7 | Fri, Oct 23 | TBD | Club and presidency updates |
-| 8 | Fri, Oct 30 | TBD | Club and presidency updates |
-| 9 | Fri, Nov 6 | TBD | Club and presidency updates |
-| 10 | Fri, Nov 13 | TBD | Club and presidency updates |
-| 11 | Fri, Nov 20 | TBD | Club and presidency updates |
-| 12 | Fri, Dec 4 | TBD | Club and presidency updates |
+| 1 | Thu, Jan 7 | Kickoff: the operating model, roles, expectations | Semester priorities by club |
+| 2 | Thu, Jan 14 | TBD | Coordination, coaching, weekly update |
+| 3 | Thu, Jan 21 | TBD | Coordination, coaching, weekly update |
+| 4 | Thu, Jan 28 | TBD | Coordination, coaching, weekly update |
+| 5 | Thu, Feb 4 | TBD | Coordination, coaching, weekly update |
+| 6 | Thu, Feb 11 | TBD | Coordination, coaching, weekly update |
+| 7 | Thu, Feb 18 | TBD | Coordination, coaching, weekly update |
+| 8 | Thu, Feb 25 | TBD | Coordination, coaching, weekly update |
+| 9 | Thu, Mar 4 | TBD | Coordination, coaching, weekly update |
+| 10 | Thu, Mar 11 | TBD | Coordination, coaching, weekly update |
+| 11 | Thu, Mar 18 | TBD | Coordination, coaching, weekly update |
+| 12 | Thu, Mar 25 | TBD | Coordination, coaching, weekly update |
+| 13 | Thu, Apr 1 | TBD | Coordination, coaching, weekly update |
+| 14 | Thu, Apr 8 | TBD | Coordination, coaching, weekly update |
 
 The leadership development column is a placeholder except for session 1. The operating model
 names three skill areas to draw from: influence, conflict, and managing up, alongside guest
@@ -31,12 +34,14 @@ speakers and case discussions.
 
 | Date | What |
 |---|---|
-| Wed, Sep 2 | First day of classes (this course first meets Fri, Sep 4) |
-| Thu, Sep 10 | Add/drop deadline |
-| Fri, Oct 16 | No class |
-| Tue, Nov 24 | Withdraw deadline |
-| Fri, Nov 27 | Thanksgiving holiday, no class |
-| Thu, Dec 10 | Last day of classes |
-| Wed, Dec 23 | Grades due |
+| Wed, Jan 6 | First day of classes (this course first meets Thu, Jan 7) |
+| Wed, Jan 13 | Add/drop deadline |
+| Mon, Jan 18 | Martin Luther King Jr. Day, no classes |
+| Mon, Feb 15 | Presidents Day, no classes |
+| Fri, Feb 26 | Mid-semester survey due (extra credit) |
+| Thu, Apr 1 | Withdraw deadline |
+| Wed, Apr 14 | Last day of classes |
+| Tue, Apr 27 | Grades due |
 
-There is no final exam. There is no class Oct 16 or Nov 27.
+Source: the [BYU 2027 academic calendar](https://academiccalendar.byu.edu/2027-calendar-list-view).
+There is no final exam. Every Thursday from Jan 7 through Apr 8 has class.

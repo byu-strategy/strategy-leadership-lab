@@ -5,7 +5,7 @@ repository.
 
 ## Project Overview
 
-Quarto book for **Strategy Leadership Lab**, **STRAT 490R Section 2**, in the BYU Marriott
+Quarto book for **Strategy Leadership Lab**, **STRAT 490R** (Section 2 in Fall 2026, Section 3 in Winter 2027, Canvas 40907), in the BYU Marriott
 School of Business. 1.5 credits, letter graded, offered fall and winter. Taught by Scott Murff,
 Strategy Program Director.
 
@@ -16,7 +16,7 @@ roundtable, once a week.
 
 STRAT 490R is a shared course number. Strategy Prototyping (`byu-strategy/strategy-prototyping`)
 uses it, and AI Foundry (`byu-strategy/ai-foundry`) is cross-listed under it as STRAT 490R /
-MBA 693R. This course is Section 2 and is separate from both. That overlap is intentional, never
+MBA 693R. This course is a separate section from both. That overlap is intentional, never
 a typo to correct.
 
 The site is student-facing. Structure follows `byu-strategy/product-management`.
@@ -34,7 +34,7 @@ The site is student-facing. Structure follows `byu-strategy/product-management`.
 ```
 index.qmd                 # Syllabus: structure, who is in the room, grading, credit vs pay
 00-schedule.qmd           # Weekly session schedule
-00-assessments.qmd        # Grading: attendance and weekly updates, 50% each
+00-assessments.qmd        # Grading: 300 points, attendance, weekly updates, STRAT 326
 01-operating-model.qmd    # Program structure, clubs, selection process, employee vs volunteer
 90-resources.qmd          # Readings and links
 ```
@@ -46,15 +46,16 @@ Source for `01-operating-model.qmd` is `_materials/Strategy_Operating_Model.pdf`
 The AI proficiency bar; the leadership development topics for sessions 2 to 12; BYU policy
 boilerplate. These are marked TBD in the files. Do not invent them, ask.
 
-Grading since 2026-11-09 (Scott): attendance 50%, weekly updates 50%. Discussant is no longer
-required; students who already led one get extra credit. The feedback conversation is not
-graded. One co-president update counts for both co-presidents, and updates that missed the CC
-count.
+Winter 2027 (Scott, 2026-12-08): Thursdays 11:00 AM to 12:15 PM, 14 sessions Jan 7 to Apr 8
+(BYU 2027 academic calendar), room TBD. 300 points: attendance 14 x 10, weekly updates 14 x 10,
+contribution to STRAT 326 (Soraya Cullimore) 20; AI Foundry leaders get contribution to the AI
+Foundry (Scott) instead. Two 10-point extra-credit items. Weekly updates are Canvas graded
+surveys written in the last 10 minutes of class, due Thursday 11:59 PM, 10% off per day, closed
+after 7 days. No emails. Sarah Millett and Luke Stacey mark attendance in Canvas as TAs. Do not
+publish an exceptions line for late updates; Scott handles those case by case. The Discussant
+role was removed.
 
-Settled: Fridays 12:30 to 1:45 PM in 1315 TNRB, 1.5 credits, 12 sessions Sep 4 to Dec 4, 2026.
-Source is the Fall 2026 teaching schedule (STRAT 490R section 002) and the BYU academic
-calendar. Nov 27 is a Thanksgiving holiday. Oct 16 was cancelled too (Scott's class email,
-2026-10-06), so 12 sessions. Attendance counts from Oct 9; everyone has full credit before that.
+Fall 2026 ended with every student given an A, conditional on the end-of-semester survey.
 
 The operating model PDF says the Lab is Pass/Fail. That is out of date: the course is letter
 graded. Do not restore Pass/Fail from the PDF.

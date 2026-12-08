@@ -10,13 +10,14 @@ sequence does not change week to week. What changes is the content inside each b
 
 | Block | Minutes | Clock | Purpose |
 |---|---|---|---|
-| Announcements | 5 | 12:30 | Logistics, deadlines, program news |
-| Discussant block | 15 | 12:35 | A company or leader chosen by the discussants, student led |
-| Drills | 10 | 12:50 | Follow along and build it live, usually with AI |
-| Practice | 45 | 1:00 | Work session. Students build, coaches roam |
+| Announcements | 5 | 11:00 | Logistics, deadlines, program news |
+| Leadership topic | 15 | 11:05 | A guest speaker, a case discussion, or a leadership skill |
+| Drills | 10 | 11:20 | Follow along and build it live, usually with AI |
+| Practice | 35 | 11:30 | Work session. Students build, coaches roam |
+| Weekly update | 10 | 12:05 | Everyone writes their update in Canvas |
 
-The first three blocks are the 30 minute leadership development block. Practice is the 45
-minute working block, published on the schedule as the project roundtable.
+The first three blocks are the 30 minute leadership development block. Practice and the weekly
+update are the 45 minute working block, published on the schedule as the project roundtable.
 
 ## Announcements (5 min)
 
@@ -28,12 +29,10 @@ Practice or in email. Standing items:
 - Recruiting calendar changes
 - New hires, role changes, vacancies
 
-## Discussant Block (15 min)
+## Leadership Topic (15 min)
 
-Up to three discussants pick a company or leader, put a link to a short pre-read in the
-sign-up sheet by Tuesday 11:59 PM, and lead the discussion. Everyone takes one turn across the
-semester. Guest speakers and case discussions take this block on the weeks they appear. See
-[Being a Discussant](05-discussant.qmd).
+A guest speaker, a case discussion, or one leadership skill: influence, conflict, or managing
+up. Guests may take more of the hour on the weeks they appear.
 
 ## Drills (10 min)
 
@@ -61,13 +60,13 @@ Rules that keep it a drill and not a lecture:
 - Two or three people read their output out loud before you move on.
 
 If a follow-along needs more room, take the extra five minutes from Practice rather than
-from the Principle block.
+from the Leadership topic block.
 
 ## Practice (45 min)
 
 Students take the rest of the hour and actually do the work. The drill showed them the move
 once. Practice is where they run it on their own club's real deliverable, at their own desk,
-for forty five minutes.
+for thirty five minutes.
 
 Scott, Sarah, and Luke roam the room the whole time. Roaming is the instruction method here.
 There is no front of the room during Practice.
@@ -88,15 +87,23 @@ Sarah and Luke have two modes and can pick per week:
 
 Decide the mode in prep, not on the fly, so the room knows who to look for.
 
-Club and presidency updates and cross-team coordination still need a home. Either give them
-the first ten minutes of Practice before students scatter, or fold the standing items into
-Announcements. Pick one and keep it the same every week.
+Cross-team coordination still needs a home. Either give it the first ten minutes of Practice
+before students scatter, or fold the standing items into Announcements. Pick one and keep it
+the same every week.
+
+Leaders helping with STRAT 326, which starts at 11:30, leave at the start of Practice and count
+as present.
+
+## Weekly Update (10 min)
+
+Stop Practice at 12:05 so everyone writes their update in Canvas before they leave. Clubs may
+use the time to talk through their week and agree on next steps first. See
+[Weekly Updates](03-weekly-updates.qmd).
 
 ## Weekly Prep Checklist
 
-- [ ] Announcements pulled from Monday's presidency roll-ups
-- [ ] Discussants confirmed, pre-read link in the sign-up sheet by Tuesday
-- [ ] Pre-read read yourself, with one or two questions in reserve if the room is quiet
+- [ ] Announcements pulled from last Friday's update summaries
+- [ ] Leadership topic set: guest confirmed, or case and questions ready
 - [ ] Follow-along built and run once yourself, with the starting prompt written down
 - [ ] Practice: what each club is working on, so roaming has a target
 - [ ] Sarah and Luke's mode set for the week: roaming or broken out
@@ -111,19 +118,19 @@ Session #__  |  Date: ______
 ANNOUNCEMENTS (5)
 -
 
-DISCUSSANT BLOCK (15)
-Discussants:
-Company or leader:
-Pre-read link:
+LEADERSHIP TOPIC (15)
+Guest, case, or skill:
 
 DRILLS (10) - follow along
 What we build:
 Tool:
 Starting prompt:
 
-PRACTICE (45) - they work, we roam
+PRACTICE (35) - they work, we roam
 What each club is working on:
 Sarah:  [ ] roaming  [ ] breakout with ______
 Luke:   [ ] roaming  [ ] breakout with ______
-Updates / coordination handled in: [ ] Announcements  [ ] first 10 of Practice
+Coordination handled in: [ ] Announcements  [ ] first 10 of Practice
+
+WEEKLY UPDATE (10) - everyone writes in Canvas, 12:05
 ```

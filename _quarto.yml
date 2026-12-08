@@ -18,7 +18,6 @@ book:
         - 02-session-template.qmd
         - 03-weekly-updates.qmd
         - 04-peer-feedback.qmd
-        - 05-discussant.qmd
         - 06-principles.qmd
     - part: Resources
       chapters:

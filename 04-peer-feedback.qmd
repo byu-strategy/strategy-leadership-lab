@@ -5,9 +5,9 @@ author: "Scott Murff"
 
 # Feedback Conversations
 
-This conversation is no longer graded, and there is no reflection to submit (updated Nov 9,
-2026). It is still recommended: once, at the end of the semester, sit down with the person you
-report to and talk about how the work is going, in both directions.
+This conversation is not graded, and there is nothing to submit. It is recommended: once, near
+the end of the semester, sit down with the person you report to and talk about how the work
+is going, in both directions.
 
 There is no survey and no rating form. Filling out a scored questionnaire about someone you
 see every week is awkward, and it produces a document instead of a conversation. The
@@ -16,9 +16,8 @@ piece of feedback in person is the single most transferable skill in this course
 
 ## Who Talks to Whom
 
-The same pairing as the [weekly updates](03-weekly-updates.qmd). You already send this person
-an update every week, so they have twelve weeks of evidence and you have nothing to explain
-from scratch.
+The people who read your [weekly updates](03-weekly-updates.qmd). They have read your update
+every week, so they have a semester of evidence and you have nothing to explain from scratch.
 
 | You are | You meet with |
 |---|---|
@@ -26,13 +25,15 @@ from scratch.
 | Club co-presidents | Their co-president, and Soraya Cullimore or Lena Lizunova |
 | Program VPs | The program co-presidents |
 | Program co-presidents | Scott Murff, and each other |
+| AI Foundry Directors | The Student Managing Director |
+| AI Foundry Student Managing Director | Scott Murff |
 
 Co-president pairs also meet with each other. You two have more visibility into
 each other's work than anyone else in the program, and no form would capture it.
 
 ## When
 
-Between Nov 17 and Dec 4. Schedule the conversation yourself.
+Between Mar 25 and Apr 8. Schedule the conversation yourself.
 
 ## How the Conversation Goes
 
@@ -84,7 +85,7 @@ works as an agenda.
 | Solid | Answer first, support underneath. Someone reading the first line knows the state of the work |
 | Strong | Writes for the specific reader. Produces the thing the team reuses |
 
-Your twelve weekly updates are the evidence here. Pull them up during the conversation.
+Your weekly updates are the evidence here. Pull them up during the conversation.
 
 **Stakeholder Presence.** How they show up in front of someone senior or outside the club:
 recruiters, alumni, firm contacts, faculty, students from other majors.
