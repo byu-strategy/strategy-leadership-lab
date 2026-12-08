@@ -94,6 +94,10 @@ the same every week.
 Leaders helping with STRAT 326, which starts at 11:30, leave at the start of Practice and count
 as present.
 
+The AI Foundry leadership team holds its weekly meeting during Practice, led by the Student
+Managing Director: Clients, Supporters, and Talent and Brand. Scott joins it when the clubs do
+not need him.
+
 ## Weekly Update (10 min)
 
 Stop Practice at 12:05 so everyone writes their update in Canvas before they leave. Clubs may
@@ -106,6 +110,7 @@ use the time to talk through their week and agree on next steps first. See
 - [ ] Leadership topic set: guest confirmed, or case and questions ready
 - [ ] Follow-along built and run once yourself, with the starting prompt written down
 - [ ] Practice: what each club is working on, so roaming has a target
+- [ ] Foundry agenda received from the Student Managing Director (Wednesday evening)
 - [ ] Sarah and Luke's mode set for the week: roaming or broken out
 
 ## Blank Session Plan
@@ -128,6 +133,7 @@ Starting prompt:
 
 PRACTICE (35) - they work, we roam
 What each club is working on:
+Foundry meeting agenda (from the Student Managing Director):
 Sarah:  [ ] roaming  [ ] breakout with ______
 Luke:   [ ] roaming  [ ] breakout with ______
 Coordination handled in: [ ] Announcements  [ ] first 10 of Practice

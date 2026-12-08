@@ -7,7 +7,7 @@ format:
 ---
 
 ::: {.course-numbers-page}
-STRAT 490R, Section 3
+STRAT 490R, Section 3 · MBA 693R, AI Foundry Leadership Lab
 :::
 
 # Syllabus
@@ -22,15 +22,27 @@ STRAT 490R, Section 3
 
 ## Content Overview
 
-Strategy Leadership Lab is a weekly working session for the roughly 30 students who lead the
-BYU Strategy Program and the four career clubs it administers: MCA, PMA, CSA, and WSA. Those
+Strategy Leadership Lab is a weekly working session for the students who lead the BYU Strategy
+Program: the program presidency, the four career clubs it administers (MCA, PMA, CSA, and WSA),
+and the leadership team of the AI Foundry, the program's experiential learning experience for
+MBA and undergraduate students. Those
 clubs serve students across campus by career interest rather than by major, and the leadership
 team reflects that: about half of the people in this room are majoring in something other than
 strategy. It exists to do two things at once: develop you as a leader, and give the whole
 leadership team protected time to coordinate on shared priorities.
 
 The Lab is the primary coordination mechanism in the [Strategy Program operating
-model](01-operating-model.qmd). One meeting cadence governs the entire program.
+model](01-operating-model.qmd). One meeting cadence governs the entire program. It meets every
+Thursday at 11:00 AM.
+
+## Course Numbers
+
+| Number | Section | Who enrolls |
+|---|---|---|
+| STRAT 490R | 3 | Strategy Program presidency and club leaders |
+| MBA 693R | AI Foundry Leadership Lab (section number to come) | AI Foundry leadership team |
+
+Both sections meet together and share one Canvas course.
 
 Enrollment is limited to program and club leaders and is open to them regardless of major. It
 is optional but encouraged for everyone serving in a presidency. If your schedule prevents you from enrolling, you are welcome to audit
@@ -52,9 +64,11 @@ the MCA, PMA, and CSA co-president pairs, the WSA co-presidents, VP Alumni, VP S
 and club VPs. They come from a range of majors, and the clubs they run serve a student
 population wider than the strategy major.
 
-Starting Winter 2027, the AI Foundry leadership team joins the Lab: nine MBA students, the
-Student Managing Director and eight Directors, who lead the AI Foundry inside the Strategy
-Program.
+The AI Foundry leadership team is part of the Lab: nine second-year MBAs who lead the Foundry
+with Scott Murff, its Faculty Director. The Student Managing Director leads the team, and eight
+Directors each own one area: Partnerships, Operations and Finance, Delivery Quality, Member
+Experience, Alumni Relations, Recruiting and Onboarding, Brand and Marketing, and Events. See the
+[Operating Model](01-operating-model.qmd#ai-foundry-leadership).
 
 ## Required Tools
 

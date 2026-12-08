@@ -14,7 +14,7 @@ The program has grown by 50% over the last five years and now serves 120 new stu
 year through the major, plus another 100 to 200 students from other majors across the
 Marriott School and campus. The operating model
 below aligns faculty, student leaders, career services, and academic advisement at that
-scale. It has three parts.
+scale. It has three parts, followed by the AI Foundry's leadership team.
 
 ## 1. Integrated Leadership
 
@@ -88,3 +88,45 @@ and time commitment.
 | Scope | Owns outcomes | Owns specific tasks and initiatives |
 | Accountability | Performance-based, like any job | Lower stakes, can step back when busy |
 | Selection | Nominated and interviewed | Selected by co-presidents |
+
+## AI Foundry Leadership {#ai-foundry-leadership}
+
+The AI Foundry is the Strategy Program's experiential learning experience for MBA and
+undergraduate students: teams of students build AI products and deliver consulting engagements
+for real clients. Its purpose: "The purpose of the AI Foundry is to develop disciple-leaders who
+use AI to enhance human flourishing."
+
+Nine second-year MBAs lead the Foundry with Scott Murff, the Faculty Director, in addition to
+their Builder role on a Foundry team. Leadership roles are not paid. Every leader enrolls in this
+Lab through the AI Foundry Leadership Lab section (MBA 693R).
+
+The structure is flat. All nine report to Scott Murff, and the Student Managing Director leads
+the team's weekly meeting, which is held during the Lab.
+
+| Role | Owns |
+|---|---|
+| Student Managing Director | The leadership team's weekly priorities and agenda |
+| Director of Partnerships | Organizations that could become clients or internship hosts |
+| Director of Operations and Finance | Engagement letters through paid invoice; the budget and grant payouts |
+| Director of Delivery Quality | Client check-ins, the client feedback survey, best practices |
+| Director of Member Experience | Member interviews and surveys, peer feedback, culture and gear |
+| Director of Alumni Relations | Alumni, the advisory board, donors, grants and sponsors |
+| Director of Recruiting and Onboarding | Who applies, who gets in, and getting them productive |
+| Director of Brand and Marketing | The brand, website, newsletter, LinkedIn and case studies |
+| Director of Events | The hackathon, speakers, information sessions and the case competition |
+
+Each role's mandate, tasks, deliverables, and KPIs are in the
+[Foundry leadership role descriptions](https://byu-strategy.github.io/ai-foundry/students/15-leadership-roles.html).
+
+### How the Foundry Team Uses the Lab
+
+- **Leadership development and drills** with everyone else in the room.
+- **Practice:** the Foundry leadership meeting, led by the Student Managing Director, in three
+  parts: Clients, Supporters, and Talent and Brand. The agenda goes to the Directors by
+  Wednesday evening.
+- **Weekly update** in Canvas like every other leader. Directors include their KPI numbers in
+  the first question. The summary goes to Scott Murff and the Student Managing Director.
+
+At least once a semester, Foundry leaders visit STRAT 326, Career Development, to tell
+undergraduates what MBAs do in the Foundry. In place of the STRAT 326 contribution score, Foundry
+leaders are assessed by Scott Murff on their contribution to the AI Foundry.

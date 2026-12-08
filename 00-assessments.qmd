@@ -15,8 +15,9 @@ your work each week, and you help lead STRAT 326.
 | Contribution to STRAT 326 | How you helped lead STRAT 326, Career Development, assessed by Soraya Cullimore at the end of the semester. | 20 |
 | **Total** | | **300** |
 
-AI Foundry leaders are assessed on their contribution to the AI Foundry by Scott Murff in
-place of STRAT 326.
+AI Foundry leaders are assessed by Scott Murff on their contribution to the AI Foundry in place
+of STRAT 326: how well they carried out their role description. See
+[AI Foundry Leadership](01-operating-model.qmd#ai-foundry-leadership).
 
 Nothing in this course is graded on hours worked. Every component is available in full to an
 unpaid volunteer VP and a paid employee alike, by design. See Credit and Pay in the
